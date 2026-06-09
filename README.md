@@ -1,16 +1,95 @@
-# Current Weather
+# Weather App
 
-This Script will help you to find current weather of any entered place.
-This script is using openweathermap.org to find the current weather.
+A simple command-line weather application built with Python. It allows users to retrieve the current temperature of a location by searching either by city name or ZIP code using the OpenWeather API.
 
-# Requirement
+## Prerequisites
 
-To run this script you need to have api key, to get an API key you first [signup here](https://home.openweathermap.org/api_keys)
+Before running the project, make sure you have:
 
-After getting the api key add in the code 
+- Python 3.10 or newer installed
+- The `requests` library installed
+
+To check your Python version:
+
+```bash
+python --version
 ```
-api_key = "Your_API_Key"
+
+To install the required dependency:
+
+```bash
+pip install requests
 ```
 
-# Result
-The output this script will generate
+You will also need a free API key from OpenWeather.
+
+Replace the following line in the script with your own API key:
+
+```python
+api_key = "YOUR_API_KEY"
+```
+
+## How to run the script
+
+### Run the application
+
+```bash
+python weather_app.py
+```
+
+## Screenshot showing the sample use of the script
+
+### Search by City Name
+
+![Weather App - City Search](resources/city.png)
+
+### Search by ZIP Code
+
+![Weather App - ZIP Search](resources/zip_code.png)
+
+
+## Features
+
+- Search weather by city name
+- Search weather by ZIP code
+- Display current temperature in Celsius
+- Display city and country information
+- Handle invalid city names
+- Handle invalid ZIP codes
+- Simple command-line interface
+
+## Example Output
+
+```text
+How do you want to search the Weather?
+1 - City Name
+2 - Zip Code
+Option: 1
+Name of the city: London
+
+The Weather in London, GB is 18.4˚C
+```
+
+### ZIP Code Search
+
+```text
+How do you want to search the Weather?
+1 - City Name
+2 - Zip Code
+Option: 2
+Zip code, Country: 90210,US
+
+The Weather in Beverly Hills, US is 24.7˚C
+```
+
+## Technologies Used
+
+- Python
+- Requests
+- OpenWeather API
+
+## Author
+
+**Jorge Valdez**
+
+GitHub: [jorgevldzs](https://github.com/jorgevldzs)
